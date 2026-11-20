@@ -1,0 +1,33 @@
+header {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 20px;
+    align-items: center;
+    padding: 40px 0;
+
+    .logo {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        .titulo {
+            font-size: 34px;
+            color: var(--shade-8);
+
+        }
+
+        .subtitulo {
+            font-size: 16px;
+            color: var(--primario);
+            font-weight: 500;
+        }
+    }
+
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+    }
+}
