@@ -1,3 +1,4 @@
+import DarkmodeSwitch from '../DarkmodeSwitch'
 import './header.css'
 export default function Header() {
     return (
@@ -12,7 +13,7 @@ export default function Header() {
                     <a href="#acerca-de">Acerca de</a>
                     <a href="#contacto">Contacto</a>
                 </nav>
-                <button>Dark mode</button>
+                <DarkmodeSwitch />
             </header >
         </>
     )
