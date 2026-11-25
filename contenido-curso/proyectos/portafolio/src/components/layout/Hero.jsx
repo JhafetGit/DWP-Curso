@@ -5,7 +5,7 @@ export default function Hero() {
         <div>
             <section className="hero">
                 <div className="contenido">
-                    <h3 className="titulo"><span>Hola </span>Soy Yo 😍😍😍</h3>
+                    <h3 className="titulo"><span>Hola </span>Soy Yo 😍😍</h3>
                     <p className="subtitulo">
                         Lorem ipsum, dolor sit amet consectetur adipisicing <br />elit. Eius, alias.
                     </p>
@@ -30,6 +30,10 @@ export default function Hero() {
                             </div>
                         </a>
                     </div>
+                </div>
+                <div className="video-container">
+                    <video src="./assets/background.mp4"
+                     loop autoPlay className='video' type='video/mp4'></video>
                 </div>
             </section>
         </div>
