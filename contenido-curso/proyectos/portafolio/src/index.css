@@ -93,7 +93,7 @@ a {
 		align-items: center;
 
 		.titulo {
-			font-family: 'Merriweather', serif;
+			font-family: Arial, Helvetica, sans-serif;
 			color: var(--shade-8);
 			font-size: 22px;
 			font-weight: 700;
