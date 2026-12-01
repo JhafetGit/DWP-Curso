@@ -42,7 +42,7 @@ export default function Trabajos() {
                                 <p className='categoria'></p>
                             </div>
                             <a href="#" className='btn-ir'>
-                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                <svg xmlns="http://www.w3.org/2000/svg"  fill="currentColor" viewBox="0 0 16 16">
                                     <path d="M0 8a8 8 0 1 0 16 0A8 8 0 0 0 0 8m5.904 2.803a.5.5 0 1 1-.707-.707L9.293 6H6.525a.5.5 0 1 1 0-1H10.5a.5.5 0 0 1 .5.5v3.975a.5.5 0 0 1-1 0V6.707z" />
                                 </svg>
                             </a>
@@ -58,7 +58,7 @@ export default function Trabajos() {
                                 <p className='categoria'></p>
                             </div>
                             <a href="#" className='btn-ir'>
-                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                <svg xmlns="http://www.w3.org/2000/svg"  fill="currentColor" viewBox="0 0 16 16">
                                     <path d="M0 8a8 8 0 1 0 16 0A8 8 0 0 0 0 8m5.904 2.803a.5.5 0 1 1-.707-.707L9.293 6H6.525a.5.5 0 1 1 0-1H10.5a.5.5 0 0 1 .5.5v3.975a.5.5 0 0 1-1 0V6.707z" />
                                 </svg>
                             </a>
@@ -74,7 +74,23 @@ export default function Trabajos() {
                                 <p className='categoria'></p>
                             </div>
                             <a href="#" className='btn-ir'>
-                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                <svg xmlns="http://www.w3.org/2000/svg"  fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M0 8a8 8 0 1 0 16 0A8 8 0 0 0 0 8m5.904 2.803a.5.5 0 1 1-.707-.707L9.293 6H6.525a.5.5 0 1 1 0-1H10.5a.5.5 0 0 1 .5.5v3.975a.5.5 0 0 1-1 0V6.707z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div className="trabajo">
+                        <a href="#" className='thumb'>
+                            <img src="./assets/trabajos/diseño-1.png" alt="" />
+                        </a>
+                        <div className="info">
+                            <div className="textos">
+                                <a href="#" className='nombre'>Trabajo 1</a>
+                                <p className='categoria'>Diseño Web</p>
+                            </div>
+                            <a href="#" className='btn-ir'>
+                                <svg xmlns="http://www.w3.org/2000/svg"  fill="currentColor" viewBox="0 0 16 16">
                                     <path d="M0 8a8 8 0 1 0 16 0A8 8 0 0 0 0 8m5.904 2.803a.5.5 0 1 1-.707-.707L9.293 6H6.525a.5.5 0 1 1 0-1H10.5a.5.5 0 0 1 .5.5v3.975a.5.5 0 0 1-1 0V6.707z" />
                                 </svg>
                             </a>
@@ -90,7 +106,7 @@ export default function Trabajos() {
                                 <p className='categoria'></p>
                             </div>
                             <a href="#" className='btn-ir'>
-                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                <svg xmlns="http://www.w3.org/2000/svg"  fill="currentColor" viewBox="0 0 16 16">
                                     <path d="M0 8a8 8 0 1 0 16 0A8 8 0 0 0 0 8m5.904 2.803a.5.5 0 1 1-.707-.707L9.293 6H6.525a.5.5 0 1 1 0-1H10.5a.5.5 0 0 1 .5.5v3.975a.5.5 0 0 1-1 0V6.707z" />
                                 </svg>
                             </a>
@@ -106,23 +122,7 @@ export default function Trabajos() {
                                 <p className='categoria'></p>
                             </div>
                             <a href="#" className='btn-ir'>
-                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-                                    <path d="M0 8a8 8 0 1 0 16 0A8 8 0 0 0 0 8m5.904 2.803a.5.5 0 1 1-.707-.707L9.293 6H6.525a.5.5 0 1 1 0-1H10.5a.5.5 0 0 1 .5.5v3.975a.5.5 0 0 1-1 0V6.707z" />
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                    <div className="trabajo">
-                        <a href="#" className='thumb'>
-                            <img src="./assets/trabajos/diseño-1.png" alt="" />
-                        </a>
-                        <div className="info">
-                            <div className="textos">
-                                <a href="#" className='nombre'>Trabajo 1</a>
-                                <p className='categoria'></p>
-                            </div>
-                            <a href="#" className='btn-ir'>
-                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                <svg xmlns="http://www.w3.org/2000/svg"  fill="currentColor" viewBox="0 0 16 16">
                                     <path d="M0 8a8 8 0 1 0 16 0A8 8 0 0 0 0 8m5.904 2.803a.5.5 0 1 1-.707-.707L9.293 6H6.525a.5.5 0 1 1 0-1H10.5a.5.5 0 0 1 .5.5v3.975a.5.5 0 0 1-1 0V6.707z" />
                                 </svg>
                             </a>
