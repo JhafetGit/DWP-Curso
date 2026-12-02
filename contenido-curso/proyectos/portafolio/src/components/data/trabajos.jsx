@@ -80,3 +80,6 @@ const trabajos = [
         }
     }
 ]
+
+
+export default trabajos;
