@@ -2,6 +2,7 @@
 import { useState } from 'react'
 import trabajos from '../data/trabajos'
 import './trabajos.css'
+import Modal from '../Modal';
 
 export default function Trabajos() {
 
@@ -74,6 +75,8 @@ export default function Trabajos() {
 
                 </div>
             </section>
+
+            <Modal />
         </>
     )
 }
