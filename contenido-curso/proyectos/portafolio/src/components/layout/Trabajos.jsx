@@ -8,6 +8,8 @@ export default function Trabajos() {
 
     const [categoria, setCategoria] = useState('todos');
     const [trabajosFiltrados, setTrabajosFiltrados] = useState(trabajos);
+    const [estadoModal, setEstadoModal] = useState(false)
+    const [trabajoSeleccionado, setTrabajoSeleccionado] = useState({})
     const handleChange = (e) => {
         const categoria = e.target.id;
         setCategoria(categoria)
@@ -17,6 +19,18 @@ export default function Trabajos() {
         }
         const trabajosFiltrados = trabajos.filter((trabajo) => trabajo.categoria === categoria ? trabajo : null);
         setTrabajosFiltrados(trabajosFiltrados)
+    }
+
+    const toogleModal = (e, id) => {
+        e.preventDefault()
+        setEstadoModal(true)
+        const trabajo = (trabajos.find((t) => t.id === id))
+        console.log("🚀 ~ toogleModal ~ trabajo:", trabajo)
+        setTrabajoSeleccionado(trabajo)
+    }
+    const cerrarModal = () => {
+        setEstadoModal(false)
+
     }
     return (
         <>
@@ -53,15 +67,15 @@ export default function Trabajos() {
                     {
                         trabajosFiltrados.map((trabajo) => (
                             <div className="trabajo" key={trabajo.id}>
-                                <a href="#" className='thumb'>
+                                <a href="#" className='thumb' onClick={(e) => toogleModal(e, trabajo.id)}>
                                     <img src={trabajo.thumb.url} alt={trabajo.thumb.alt} />
                                 </a>
                                 <div className="info">
                                     <div className="textos">
-                                        <a href="#" className='nombre'>{trabajo.info.nombre}</a>
+                                        <a href="#" className='nombre' onClick={(e) => toogleModal(e, trabajo.id)}>{trabajo.info.nombre}</a>
                                         <p className='categoria'>{trabajo.categoria}</p>
                                     </div>
-                                    <a href="#" className='btn-ir'>
+                                    <a href="#" className='btn-ir' onClick={(e) => toogleModal(e, trabajo.id)}>
                                         <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 16 16">
                                             <path d="M0 8a8 8 0 1 0 16 0A8 8 0 0 0 0 8m5.904 2.803a.5.5 0 1 1-.707-.707L9.293 6H6.525a.5.5 0 1 1 0-1H10.5a.5.5 0 0 1 .5.5v3.975a.5.5 0 0 1-1 0V6.707z" />
                                         </svg>
@@ -76,7 +90,8 @@ export default function Trabajos() {
                 </div>
             </section>
 
-            <Modal />
+
+            {estadoModal && <Modal cerrarModal={cerrarModal} trabajoSeleccionado={trabajoSeleccionado} />}
         </>
     )
 }
