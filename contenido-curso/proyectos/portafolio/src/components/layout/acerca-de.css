@@ -94,6 +94,15 @@
                         }
                     }
                 }
+
+                .col-2 {
+                    align-items: center;
+
+                    .pre-titulo,
+                    .titulo {
+                        text-align: center;
+                    }
+                }
             }
         }
     }
