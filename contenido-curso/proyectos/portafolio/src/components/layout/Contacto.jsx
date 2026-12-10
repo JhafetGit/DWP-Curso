@@ -21,7 +21,10 @@ export default function Contacto() {
         const mensajeValido = regex.mensaje.test(mensaje)
         if (!nombreValido || !correoValido || !mensajeValido) {
             setError('Todos los campos son obligatorios')
+            return
         }
+        setError(null)
+        e.target.submit()
     }
 
     return (
