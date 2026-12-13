@@ -1,1 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
 @import "tailwindcss";
+
+@theme {
+    --font-sans: "Google Sans", sans-serif;
+    --color-primario: #62a87c;
+    --color-secundario: #7ee081;
+
+    --color-detalles-100:#8447ff;
+
+}
