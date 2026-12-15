@@ -6,6 +6,10 @@
     --color-primario: #62a87c;
     --color-secundario: #7ee081;
 
-    --color-detalles-100:#8447ff;
+    --color-detalles-100: #8447ff;
+
+    --background-image-comida: url('../public/img/comida.svg');
+    --background-image-hero: url('../public/img/paisaje3.jpg');
+    --background-image-hero2: url('../public/img/desierto.png');
 
 }
