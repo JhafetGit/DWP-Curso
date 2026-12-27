@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <link href="./output.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <h2 class="m-5 mt-10 font-bold text-3xl">Display</h2>
+    <p class="m-5">.flex</p>
+    <div class=" flex bg-slate-200 m-5 p-5 gap-5">
+        <div class="bg-indigo-500 text-white p-5">Caja 1</div>
+        <div class="bg-indigo-500 text-white p-5">Caja 2</div>
+        <div class="bg-indigo-500 text-white p-5">Caja 3</div>
+        <div class="bg-indigo-500 text-white p-5">Caja 4</div>
+    </div>
+    <p class="m-5">.inline-flex</p>
+    <div class=" inline-flex bg-slate-200 m-5 p-5 gap-5">
+        <div class="bg-indigo-500 text-white p-5">Caja 1</div>
+        <div class="bg-indigo-500 text-white p-5">Caja 2</div>
+        <div class="bg-indigo-500 text-white p-5">Caja 3</div>
+        <div class="bg-indigo-500 text-white p-5">Caja 4</div>
+    </div>
+    <h2 class="m-5 mt-10 font-bold text-3xl">Grow, Shrink, Flex</h2>
+    <p class="m-5">GROW</p>
+    <div class=" flex bg-slate-200 m-5 p-5 gap-5 ">
+        <div class="bg-indigo-500 text-white p-5 grow-0">Caja 1</div>
+        <div class="bg-indigo-500 text-white p-5 grow">Caja 2</div>
+        <div class="bg-indigo-500 text-white p-5 grow">Caja 3</div>
+    </div>
+    <p class="m-5">Shrink</p>
+    <div class=" flex bg-slate-200 m-5 p-5 gap-5 ">
+        <div class="bg-indigo-500 text-white p-5 w-80  shrink-0">Caja 1</div>
+        <div class="bg-indigo-500 text-white p-5 w-80 shrink">Caja 2</div>
+        <div class="bg-indigo-500 text-white p-5 w-80 shrink">Caja 3</div>
+    </div>
+    <p class="m-5">Flex None y Flext intial</p>
+    <div class=" flex bg-slate-200 m-5 p-5 gap-5 ">
+        <div class="bg-indigo-500 text-white p-5 w-80 flex-none">Caja 1</div>
+        <div class="bg-indigo-500 text-white p-5 w-80 flex-initial">Caja 2</div>
+    </div>
+
+    <h2 class="m-5 mt-10 font-bold text-3xl">Wrap</h2>
+    <p class="m-5">Flex Wrap</p>
+
+    <div class=" flex bg-slate-200 m-5 p-5 gap-5 flex-wrap">
+        <div class="bg-indigo-500 text-white p-5 w-60 ">1. Lorem ipsum dolor sit.</div>
+        <div class="bg-indigo-500 text-white p-5 w-60 ">2. Lorem ipsum dolor sit.</div>
+        <div class="bg-indigo-500 text-white p-5 w-60 ">3. Lorem ipsum dolor sit.</div>
+        <div class="bg-indigo-500 text-white p-5 w-60 ">4. Lorem ipsum dolor sit.</div>
+        <div class="bg-indigo-500 text-white p-5 w-60 ">5. Lorem ipsum dolor sit.</div>
+    </div>
+
+    <p class="m-5">Flex Wrap-reverse</p>
+    <div class=" flex bg-slate-200 m-5 p-5 gap-5 flex-wrap-reverse">
+        <div class="bg-indigo-500 text-white p-5 w-60 ">1. Lorem ipsum dolor sit.</div>
+        <div class="bg-indigo-500 text-white p-5 w-60 ">2. Lorem ipsum dolor sit.</div>
+        <div class="bg-indigo-500 text-white p-5 w-60 ">3. Lorem ipsum dolor sit.</div>
+        <div class="bg-indigo-500 text-white p-5 w-60 ">4. Lorem ipsum dolor sit.</div>
+        <div class="bg-indigo-500 text-white p-5 w-60 ">5. Lorem ipsum dolor sit.</div>
+    </div>
+    <p class="m-5">Flex No Wra p</p>
+    <div class=" flex bg-slate-200 m-5 p-5 gap-5 flex-nowrap">
+        <div class="bg-indigo-500 text-white p-5 w-60 ">1. Lorem ipsum dolor sit.</div>
+        <div class="bg-indigo-500 text-white p-5 w-60 ">2. Lorem ipsum dolor sit.</div>
+        <div class="bg-indigo-500 text-white p-5 w-60 ">3. Lorem ipsum dolor sit.</div>
+        <div class="bg-indigo-500 text-white p-5 w-60 ">4. Lorem ipsum dolor sit.</div>
+        <div class="bg-indigo-500 text-white p-5 w-60 ">5. Lorem ipsum dolor sit.</div>
+    </div>
+    <h2 class="m-5 mt-10 font-bold text-3xl">Order</h2>
+    <p class="m-5">Flex No Wra p</p>
+    <div class=" flex bg-slate-200 m-5 p-5 gap-5 flex-nowrap">
+        <div class="bg-indigo-500 text-white p-5 w-60 order-last">1</div>
+        <div class="bg-indigo-500 text-white p-5 w-60 order-4 ">2</div>
+        <div class="bg-indigo-500 text-white p-5 w-60 ">3</div>
+        <div class="bg-indigo-500 text-white p-5 w-60 ">4</div>
+        <div class="bg-indigo-500 text-white p-5 w-60 order-first">5</div>
+    </div>
+
+</body>
+
+</html>

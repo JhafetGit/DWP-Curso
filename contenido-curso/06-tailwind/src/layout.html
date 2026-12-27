@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Tailwind</title>
+    <link href="./output.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-slate-300">
+
+    <div class=" w-11/12 mx-auto my-10 grid grid-cols-12 gap-5 max-w-5xl ">
+        <header class="bg-slate-500 p-10 rounded text-center col-span-full">HEADER</header>
+        <main class="col-span-12 grid grid-cols-12 gap-5">
+            <article class="bg-slate-500 p-10 rounded h-100 text-center  col-span-12  md:col-span-8">CONTENIDO</article>
+            <aside class="bg-slate-500 p-10 rounded text-center col-span-12   md:col-span-4">ASIDE</aside>
+
+        </main>
+        <section class="col-span-12 grid gap-5  grid-cols-12">
+            <div class="bg-slate-500 p-10 rounded text-center col-span-6 md:col-span-4">WIDGET</div>
+            <div class="bg-slate-500 p-10 rounded text-center col-span-6 md:col-span-4">WIDGET</div>
+            <div class="bg-slate-500 p-10 rounded text-center col-span-12 md:col-span-4">WIDGET</div>
+        </section>
+        <footer class="bg-slate-500 p-10 rounded text-center col-span-full">FOOTER</footer>
+    </div>
+
+</body>
+
+</html>

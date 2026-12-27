@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-sans: "Google Sans", sans-serif;
+    --color-primario: #62a87c;
+    --color-secundario: #7ee081;
+
+    --color-detalles-100: #8447ff;
+
+    --background-image-comida: url('../public/img/comida.svg');
+    --background-image-hero: url('../public/img/paisaje3.jpg');
+    --background-image-hero2: url('../public/img/desierto.png');
+
+    --animate-boton: latido 1s ease-in-out infinite;
+
+    @keyframes latido {
+        0% {
+            transform: scale(1);
+        }
+
+        50% {
+            transform: scale(1.1);
+
+        }
+
+        100% {
+            transform: scale(1);
+
+        }
+    }
+}
