@@ -1,14 +1,31 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>pizzeria</title>
-    <link rel="stylesheet" href="/src/style.css">
-  </head>
-  <body>
-    <div id="app"></div>
-    <h1>HOla Mundo</h1>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>pizzeria</title>
+  <link rel="stylesheet" href="/src/style.css">
+  <script defer type="module" src="/src/main.js"></script>
+
+</head>
+
+<body class="bg-bacground">
+  <header
+    class="bg-hero pt-10 bg-cover bg-center  before:content-[''] before:bg-red-950/70 before:w-full before:h-full before:block before:absolute before:top-0 relative before:z-0 text-white">
+    <div class="relative z-10 w-11/12 mx-auto max-w-7xl">
+      <div class="flex flex-wrap items-center justify-between gap-7">
+        <h3 class="font-titulo text-4xl font-semibold">SuperPizzas</h3>
+        <nav class="flex flex-wrap items-center justify-center gap-7 text-nowrap text-center font-semibold uppercase">
+          <a class="hover:underline" href="menu.html">Menú</a>
+          <a class="hover:underline" href="index.html#sucursales">Sucursales</a>
+          <a class="hover:underline" href="index.html#acerca-de">Acerca de</a>
+          <a class="hover:underline" href="#">Contacto</a>
+        </nav>
+      </div>
+    </div>
+
+  </header>
+</body>
+
 </html>
